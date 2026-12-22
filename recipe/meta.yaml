@@ -1,5 +1,5 @@
 {% set name = "jsonnet-bundler" %}
-{% set version = "0.6.0" %}
+{% set version = "0.6.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jsonnet-bundler/jsonnet-bundler/archive/v{{ version }}.tar.gz
-  sha256: 116ab7d6e6090d973998f69ace133c247ae36373fbffe5cb3dce668615b31dea
+  sha256: e70b59c937e4dd4983d569626fb216fca968ef41a91a2df8cbe06347263658b1
 
 build:
   number: 0
